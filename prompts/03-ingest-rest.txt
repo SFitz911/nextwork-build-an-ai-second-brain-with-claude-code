@@ -1,0 +1,1 @@
+Run the /ingest command's procedure on each of the remaining four files in raw/, one after another: raw/2026-11-09-hydration.md, raw/2026-11-16-oven-spring.md, raw/2026-11-23-proofing.md and raw/2026-11-30-flour-notes.md. Reuse and extend existing concept pages instead of duplicating them, and cross-link related pages. Then tell me how many pages the wiki has.
